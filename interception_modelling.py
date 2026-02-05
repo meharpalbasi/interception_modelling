@@ -50,7 +50,7 @@ print(pbp.shape)
 # In[7]:
 
 
-pbp_clean = pbp[pbp['pass'] == 1 & (pbp['play_type'] != 'no_play')]
+pbp_clean = pbp[(pbp['pass'] == 1) & (pbp['play_type'] != 'no_play')]
 
 
 # In[8]:

@@ -1,0 +1,7 @@
+nfl-data-py
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
